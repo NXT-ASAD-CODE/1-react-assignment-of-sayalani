@@ -1,5 +1,10 @@
 .App {
   text-align: center;
+  
+}
+body{
+  background-color: black;
+  color: white;
 }
 
 .App-logo {
@@ -35,4 +40,14 @@
   to {
     transform: rotate(360deg);
   }
+}
+footer{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  color: black;
+  background-color: white;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
 }
